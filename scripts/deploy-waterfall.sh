@@ -127,6 +127,11 @@ seed_repos() {
     for repo in $TEST_REPOS; do
         local repo_dir=""
         for candidate in \
+            "$ECO_ROOT/ecoPrimals/$repo" \
+            "$ECO_ROOT/syntheticChemistry/$repo" \
+            "$ECO_ROOT/protoKarya/$repo" \
+            "$ECO_ROOT/sporeGarden/$repo" \
+            "$ECO_ROOT/defendDetroit/$repo" \
             "$ECO_ROOT/infra/$repo" \
             "$ECO_ROOT/springs/$repo" \
             "$ECO_ROOT/primals/$repo" \
